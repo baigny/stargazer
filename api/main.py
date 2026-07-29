@@ -622,6 +622,8 @@ from engine.gallery import add_gallery_entry, get_gallery_entries, get_gallery_i
 import base64
 from fastapi import Response
 
+import utils.transport
+import utils.session
 class GalleryUploadRequest(BaseModel):
     target_id: str
     target_name: str
